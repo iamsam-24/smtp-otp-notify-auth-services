@@ -12,7 +12,7 @@ import lombok.Setter;
 public class UserRequest {
 
     @Email
-    private String Email;
+    private String email;
 
     @Min(8)
     private String password;
